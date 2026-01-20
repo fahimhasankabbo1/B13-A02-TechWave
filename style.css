@@ -14,7 +14,7 @@ body {
 
 .bg {
     position: absolute;
-    top: 0;
+    top: 50px;
     left: 0;
     width: 100vw;
     height: 100vh;
@@ -29,6 +29,10 @@ body {
     display: flex;
     flex-direction: column;
 }
+.nav-div{
+ width: 100%;
+    
+}
 
 .navbar {
     display: flex;
@@ -36,11 +40,16 @@ body {
     align-items: center;
     padding: 30px 80px;
     border-bottom: 1px solid #260d50;
+    background-color: #1A0B2E;
+    padding-left: 200px;
+padding-right: 200px;
+   
 }
 
 .text {
     font-size: 40px;
     font-weight: 800;
+    
 }
 
 .text span {
@@ -54,7 +63,7 @@ body {
     color: white;
     text-decoration: none;
     margin: 0 20px;
-    font-size: 14px;
+    font-size: 17px;
     opacity: 0.9;
 }
 
@@ -70,8 +79,8 @@ body {
     position: relative;
     overflow: hidden;
     z-index: 1;
-    box-shadow: 0 4px 15px rgba(195, 0, 255, 0.3); 
-}
+    box-shadow: 0 4px 15px rgba(195, 0, 255, 0.3);
+    }
     
    .top-sub-btn:hover {
     transform: translateY(-3px); 
@@ -105,9 +114,10 @@ body {
 
 .v {
     position: relative;
-    width: 350px;
+    width: 485px;
     margin-bottom: 20px;
-    top: -60px;
+    top: -35px;
+    left: 10px;
 }
 
 .circle-img {
@@ -124,13 +134,13 @@ body {
 
 .new-badge {
     position: absolute;
-    top: 18px;
+    top: 30px;
     right: 20px;
     background:#00ffa3;
     color: rgb(0, 0, 0);
     font-size: 20px;
-    font-weight: 800;
-    padding: 7px 17px;
+    font-weight:800;
+    padding: 13px 25px;
     border-radius: 10000px;
     box-shadow: 0 0 15px rgba(0, 255, 163, 0.6);
 }

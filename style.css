@@ -625,3 +625,147 @@ body {
     letter-spacing: 0.5px;
 
 }
+
+@media (max-width: 576px) {
+  .navbar {
+    padding: 20px;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+
+  .text {
+    font-size: 30px;
+  }
+
+  .v {
+    width: 230px;
+    top: -30px;
+  }
+
+  .mic-icon {
+    width: 90px;
+  }
+
+  .new-badge {
+    font-size: 14px;
+    padding: 5px 12px;
+  }
+
+  .content h1 {
+    font-size: 40px;
+  }
+
+  .content p {
+    font-size: 14px;
+    padding: 0 15px;
+  }
+
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    justify-content: center;
+    width: 100%;
+    gap: 15px;
+    margin: 20px 0;
+  }
+
+  .buttons button, 
+  .buttons a { 
+    width: 85% !important;
+    max-width: 320px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+
+  .about-container h2,
+  .title-text {
+    font-size: 30px;
+  }
+
+  .stats-row {
+    flex-direction: column;
+    gap: 40px;
+  }
+
+  
+  .features-wrapper {
+    flex-direction: column;
+  }
+
+  .horizontal-card {
+    flex-direction: column;
+  }
+
+  .bolt-icon {
+    width: 80px;
+    margin: 0;
+  }
+
+ 
+  .episodes-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .host-card {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .host-img img {
+    width: 160px;
+    height: 160px;
+  }
+
+  .footer-socials {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .footer-logo {
+    font-size: 40px;
+  }
+}
+
+@media (min-width: 576px) and (max-width: 992px) {
+
+  .navbar {
+    padding: 25px 40px;
+  }
+
+  .text {
+    font-size: 34px;
+  }
+
+  .nav-links a {
+    margin: 0 10px;
+  }
+
+  .v {
+    width: 280px;
+  }
+
+  .content h1 {
+    font-size: 50px;
+  }
+
+  .features-wrapper {
+    flex-direction: column;
+  }
+
+  .episodes-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .host-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}

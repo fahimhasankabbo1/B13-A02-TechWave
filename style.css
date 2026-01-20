@@ -406,6 +406,12 @@ body {
     text-align: center;
 }
 
+.title-text {
+    color: #fff;
+    font-size: 36px;
+    font-weight: 700;
+}
+
 .episodes-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -413,15 +419,22 @@ body {
     margin-top: 50px;
 }
 
+/* Card as link */
 .episode-card {
     background: #250D44;
     border-radius: 25px;
     overflow: hidden;
     text-align: left;
     transition: transform 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    cursor: pointer;
 }
 
-.episode-card:hover { transform: translateY(-10px); }
+.episode-card:hover {
+    transform: translateY(-10px);
+}
 
 .thumbnail {
     position: relative;
@@ -429,7 +442,11 @@ body {
     height: 220px;
 }
 
-.thumbnail img { width: 100%; height: 100%; object-fit: cover; }
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
 
 .play-btn-css {
     position: absolute;
@@ -444,7 +461,6 @@ body {
     justify-content: center;
     align-items: center;
     box-shadow: 0 0 15px rgba(255, 0, 255, 0.5);
-    cursor: pointer;
 }
 
 .triangle {
@@ -456,19 +472,30 @@ body {
     margin-left: 4px;
 }
 
-.ep-info { padding: 25px; }
-.ep-info h3 { font-size: 20px; margin-bottom: 12px; }
-.ep-info p { font-size: 14px; color: #a1a1a1; line-height: 1.5; margin-bottom: 20px; }
+.ep-info {
+    padding: 20px;
+}
+
+.ep-info h3 {
+    color: #fff;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.ep-info p {
+    color: #ccc;
+    font-size: 14px;
+    line-height: 1.6;
+}
 
 .duration-box {
     display: flex;
     align-items: center;
     gap: 8px;
-    color: #00ffa3;
+    margin-top: 15px;
+    color: #00ff9c;
     font-size: 14px;
-    font-weight: 600;
 }
-.duration-box img { width: 16px; }
 .host-section {
     padding: 80px 10%;
     background-color: #1A0B2E;
@@ -497,6 +524,104 @@ body {
 .host-details h2 { font-size: 32px; margin-bottom: 15px; }
 .host-details p { color: #a1a1a1; font-size: 15px; line-height: 1.6; margin-bottom: 25px; }
 
-.social-icons { display: flex; gap: 15px; }
-.social-icons img { width: 22px; height: 22px; cursor: pointer; transition: 0.3s; }
-.social-icons img:hover { transform: translateY(-5px); }
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-items {
+    width: 40px;
+    height: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.social-items img {
+    width: 18px;
+    height: 18px;
+    transition: 0.3s;
+}
+
+.social-items:hover {
+    transform: translateY(-5px);
+    border-color: #ff00ff;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+.techwave-footer {
+    width: 100%;
+    padding: 100px 20px 60px;
+    background-color: #0b021a; 
+    background-image: url('assets/footer-bg.png'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    text-align: center;
+    position: relative;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-logo {
+    font-size: 60px;
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 40px;
+    letter-spacing: -1.5px;
+}
+
+.footer-logo span {
+    background: linear-gradient(90deg, #ff8a00, #ff00ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.footer-socials {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+
+.social-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: transform 0.3s ease, opacity 0.3s ease; 
+    opacity: 0.8; 
+}
+.social-item:hover {
+    transform: translateY(-5px); 
+    opacity: 1;
+}
+
+.social-item img {
+    width: 22px;
+    height: auto;
+    transition: transform 0.3s ease;
+}
+
+.social-item:hover img {
+    transform: scale(1.1); 
+
+}
+
+.footer-copyright {
+    color: #a1a1a1ff;
+    font-size: 14px;
+    margin-top: 20px;
+    letter-spacing: 0.5px;
+
+}
